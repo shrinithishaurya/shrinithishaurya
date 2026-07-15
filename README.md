@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Shrinithi Shaurya 👋
 
-<!--
-**shrinithishaurya/shrinithishaurya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Computational biology researcher and AI developer** from Chandler, Arizona.
+Incoming Computer Science student at **Cal Poly San Luis Obispo** (Class of 2030).
 
-Here are some ideas to get you started:
+**Portfolio:** [shrinithishaurya.github.io/shrinithi-shaurya](https://shrinithishaurya.github.io/shrinithi-shaurya/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I do
+
+- Machine learning research on colorectal cancer treatment outcomes at the **ASU Biodesign Institute** — presented at AzSEF 2026
+- Computational neuroscience modeling with NetLogo and MATLAB at ASU's School of Mathematical and Statistical Sciences
+- Protein structure and biomarker analysis with AlphaFold at the ASU College of Health Solutions
+- AI Education Intern at the **Mark Cuban Foundation**, teaching AI literacy to students nationwide
+- Co-founder of **Aztecs Who Code** — student-led coding bootcamps that have taught 50+ students at the Chandler Public Library
+
+## Tech I work with
+
+`Python` `Java` `JavaScript` `MATLAB` `Pandas` `NumPy` `scikit-bio` `AlphaFold` `NetLogo` `HTML/CSS` `MERN Stack`
+
+## Get in touch
+
+- 🌐 [Portfolio website](https://shrinithishaurya.github.io/shrinithi-shaurya/)
+- 💼 [LinkedIn](https://linkedin.com/in/shrinithi-shaurya)
+- 📧 shaurya.shrinithi@gmail.com
