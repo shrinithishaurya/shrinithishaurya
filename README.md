@@ -3,7 +3,7 @@
 **Computational biology researcher and AI developer** from Chandler, Arizona.
 Incoming Computer Science student at **Cal Poly San Luis Obispo** (Class of 2030).
 
-**Portfolio:** [shrinithishaurya.github.io/shrinithi-shaurya](https://shrinithishaurya.github.io/shrinithi-shaurya/)
+**Portfolio:** [shrinithishaurya.com](shrinithishaurya.com)
 
 ## What I do
 
